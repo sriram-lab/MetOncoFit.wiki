@@ -5,3 +5,6 @@ There are 5 main Python scripts used to run MetOncoFit:
   * `random_forest.py`: the random forest algorithm for MetOncoFit
   * `validator.py`: calculates statistics and validation metrics from MetOncoFit prediction
   * `visualizations.py`: creates relevant plots
+
+## `process.py`
+
