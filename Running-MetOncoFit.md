@@ -6,5 +6,7 @@ There are 5 main Python scripts used to run MetOncoFit:
   * `validator.py`: calculates statistics and validation metrics from MetOncoFit prediction
   * `visualizations.py`: creates relevant plots
 
-## `process.py`
+This page describes the process of running MetOncoFit step by step:
+
+ 
 
